@@ -669,7 +669,7 @@ npx skills add https://github.com/gmh5225/awesome-game-security --skill reverse-
 - https://github.com/gmh5225/Rootkit [Collection of codes focused on Linux rootkits]
 - https://github.com/ARandomPerson7/Appsealing-Reversal [A Reversal and bypass for Appsealing]
 - https://klecko.github.io/posts/selinux-bypasses [Bypass selinux]
-- https://github.com/Solaree/pairipcore [Public researchings of the Google's Android apps protection]
+- https://github.com/gmh5225/pairipcore [Public researchings of the Google's Android apps protection]
 - https://github.com/enjoy-digital/litepcie [Small footprint and configurable PCIe core]
 - https://lolc2.github.io [collection of C2 frameworks that leverage legitimate services to evade detection]
 
@@ -3368,7 +3368,7 @@ Adds drag- to- resize functionality to the main GTA V window](https://github.com
 - https://github.com/gmh5225/alt-V-Anticheat-Guide [GTA5 MP servers]
 - https://github.com/gmh5225/packer-tutorial [Packer]
 - https://github.com/gmh5225/ghostbusters [Senior Design: Anit-Cheat Detection system]
-- https://github.com/Solaree/pairipcore [Public researchings of the Google's Android apps protection]
+- https://github.com/gmh5225/pairipcore [Public researchings of the Google's Android apps protection]
 - https://github.com/bad-antics/rce-shield [RCE Shield - Remote Code Execution hardening toolkit for PC gamers. Scans game launchers, anti-cheat, mods, overlays, peripherals & network for vulnerabilities]
 
 > Stress Testing
