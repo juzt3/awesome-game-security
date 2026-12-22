@@ -664,10 +664,10 @@ npx skills add https://github.com/gmh5225/awesome-game-security --skill reverse-
 - https://github.com/rmusser01/Infosec_Reference/blob/master/Draft/Games.md [Game Hacking]
 - https://github.com/cragson/osmium [C++ Framework for external cheats]
 - https://github.com/WangXuan95/Xilinx-FPGA-PCIe-XDMA-Tutorial [DMA Tutorial]
-- https://github.com/NetKingJ/awesome-android-security [Android (Samsung) Security Research References]
+- https://github.com/gmh5225/awesome-android-security [Android (Samsung) Security Research References]
 - https://github.com/gregkh/kernel-development [Linux kernel development]
 - https://github.com/gmh5225/Rootkit [Collection of codes focused on Linux rootkits]
-- https://github.com/ARandomPerson7/Appsealing-Reversal [A Reversal and bypass for Appsealing]
+- https://github.com/gmh5225/Appsealing-Reversal [A Reversal and bypass for Appsealing]
 - https://klecko.github.io/posts/selinux-bypasses [Bypass selinux]
 - https://github.com/gmh5225/pairipcore [Public researchings of the Google's Android apps protection]
 - https://github.com/enjoy-digital/litepcie [Small footprint and configurable PCIe core]
@@ -675,7 +675,7 @@ npx skills add https://github.com/gmh5225/awesome-game-security --skill reverse-
 
 > Debugging
 - https://github.com/gmh5225/gmh5225/lists/debugger [List]
-- https://github.com/cheat-engine/cheat-engine
+- https://github.com/gmh5225/cheat-engine
 - https://github.com/SinaKarvandi/Hypervisor-From-Scratch [Hypervisor]
 - https://github.com/gmh5225/CheatEngineMonoHelper [CE Mono Helper]
 - https://github.com/gmh5225/frida-ceserver [CE Server For IOS]
