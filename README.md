@@ -665,7 +665,7 @@ npx skills add https://github.com/gmh5225/awesome-game-security --skill reverse-
 - https://github.com/cragson/osmium [C++ Framework for external cheats]
 - https://github.com/WangXuan95/Xilinx-FPGA-PCIe-XDMA-Tutorial [DMA Tutorial]
 - https://github.com/gmh5225/awesome-android-security [Android (Samsung) Security Research References]
-- https://github.com/gregkh/kernel-development [Linux kernel development]
+- https://github.com/gmh5225/kernel-development [Linux kernel development]
 - https://github.com/gmh5225/Rootkit [Collection of codes focused on Linux rootkits]
 - https://github.com/gmh5225/Appsealing-Reversal [A Reversal and bypass for Appsealing]
 - https://klecko.github.io/posts/selinux-bypasses [Bypass selinux]
